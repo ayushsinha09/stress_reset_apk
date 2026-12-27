@@ -1,0 +1,6 @@
+{
+  "name": "Stress Reset",
+  "description": "Offline interactive 3D nature environments with on-device stress check-in, breathing guide, procedural ambient soundscapes, and 360-degree motion look.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

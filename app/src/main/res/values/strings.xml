@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stress Reset</string>
+
+    <!-- Scene Names & Subtitles -->
+    <string name="scene_riverside_name">Riverside</string>
+    <string name="scene_riverside_subtitle">Cool misty valley &amp; flowing river</string>
+    <string name="scene_riverside_badge">High Stress</string>
+
+    <string name="scene_forest_name">Pine Forest</string>
+    <string name="scene_forest_subtitle">Soft-lit pines &amp; drifting dust</string>
+    <string name="scene_forest_badge">Medium Stress</string>
+
+    <string name="scene_mountain_name">Golden Valley</string>
+    <string name="scene_mountain_subtitle">Warm alpine peaks &amp; mirror lake</string>
+    <string name="scene_mountain_badge">Low Stress</string>
+
+    <string name="scene_aurora_name">Aurora Fjord</string>
+    <string name="scene_aurora_subtitle">Shimmering northern lights over ice water</string>
+    <string name="scene_aurora_badge">Night Reset</string>
+
+    <string name="scene_zen_garden_name">Zen Garden</string>
+    <string name="scene_zen_garden_subtitle">Lantern glow, gentle rain &amp; pond ripples</string>
+    <string name="scene_zen_garden_badge">Deep Focus</string>
+
+    <string name="scene_ocean_name">Starlight Ocean</string>
+    <string name="scene_ocean_subtitle">Moonlit swells &amp; bioluminescent mist</string>
+    <string name="scene_ocean_badge">Sleep Drift</string>
+
+    <string name="scene_desert_name">Sunset Desert</string>
+    <string name="scene_desert_subtitle">Warm amber dunes &amp; quiet oasis lagoon</string>
+    <string name="scene_desert_badge">Warm Release</string>
+
+    <string name="scene_lotus_name">Lotus Lagoon</string>
+    <string name="scene_lotus_subtitle">Glowing lotus blooms &amp; twilight fireflies</string>
+    <string name="scene_lotus_badge">Heart Calm</string>
+
+    <string name="scene_cabin_name">Snowy Cabin</string>
+    <string name="scene_cabin_subtitle">Gentle snowfall &amp; warm hearth glow</string>
+    <string name="scene_cabin_badge">Cozy Safety</string>
+
+    <string name="scene_cosmos_name">Cosmic Nebula</string>
+    <string name="scene_cosmos_subtitle">Swirling starlight ribbons &amp; mirror sky</string>
+    <string name="scene_cosmos_badge">Mind Float</string>
+
+    <string name="scene_dawn_village_name">Dawn Village</string>
+    <string name="scene_dawn_village_subtitle">Golden morning mist, huts, sunbeams &amp; birdsong</string>
+    <string name="scene_dawn_village_badge">Morning Peace</string>
+
+    <string name="scene_himalaya_name">Himalaya Peak</string>
+    <string name="scene_himalaya_subtitle">Real snow-capped peaks, crisp wind &amp; alpine lake</string>
+    <string name="scene_himalaya_badge">Fresh Clarity</string>
+
+    <!-- Controls & Labels -->
+    <string name="label_stress_level">Stress Level</string>
+    <string name="stress_band_calm">Calm &amp; Grounded</string>
+    <string name="stress_band_mild">Slightly Tense</string>
+    <string name="stress_band_moderate">Moderate Load</string>
+    <string name="stress_band_high">High Stress</string>
+    <string name="stress_effect_hint">Adjusts water flow, wind, mist &amp; soundscape</string>
+
+    <string name="action_enable_motion">Enable Motion</string>
+    <string name="action_motion_on">Motion On</string>
+    <string name="action_recenter">Recenter</string>
+    <string name="action_sound_on">Soundscape On</string>
+    <string name="action_sound_off">Soundscape Muted</string>
+    <string name="action_zen_mode">Enter Zen View</string>
+    <string name="action_exit_zen">Show Controls</string>
+    <string name="action_vr_split">VR Split</string>
+    <string name="action_mono_view">360 View</string>
+    <string name="action_check_in">Check-In</string>
+    <string name="action_breathe">Breathe</string>
+    <string name="action_let_go">Let Go</string>
+    <string name="action_ground">Ground</string>
+    <string name="action_timer">Timer</string>
+    <string name="action_enter_scene">Enter Scene</string>
+    <string name="action_start_session">Start</string>
+    <string name="action_stop_session">Stop</string>
+    <string name="action_close">Close</string>
+
+    <!-- Motion Status -->
+    <string name="motion_hint_drag">Drag to look 360° • Tap for calming ripples</string>
+    <string name="motion_hint_gyro">Turn phone to look around • Drag to fine-tune</string>
+    <string name="motion_unavailable">Motion sensor unavailable — use touch drag</string>
+
+    <!-- Check-in -->
+    <string name="checkin_title">Quick Stress Check-In</string>
+    <string name="checkin_subtitle">Private, on-device wellness estimate — not a medical assessment.</string>
+    <string name="checkin_q_mind">Mental load</string>
+    <string name="checkin_q_mind_low">Clear</string>
+    <string name="checkin_q_mind_high">Racing</string>
+    <string name="checkin_q_body">Body tension</string>
+    <string name="checkin_q_body_low">Relaxed</string>
+    <string name="checkin_q_body_high">Tight</string>
+    <string name="checkin_q_energy">Energy &amp; rest</string>
+    <string name="checkin_q_energy_low">Rested</string>
+    <string name="checkin_q_energy_high">Drained</string>
+    <string name="checkin_result_label">Estimated Stress Score</string>
+    <string name="checkin_recommended_label">Recommended Sanctuary</string>
+    <string name="checkin_history_tab">History</string>
+    <string name="checkin_new_tab">Check-In</string>
+    <string name="checkin_empty_history">Complete a check-in or reset session to track your calm trend locally.</string>
+
+    <!-- Breathing -->
+    <string name="breath_box">Box 4-4-4-4</string>
+    <string name="breath_relax">Relax 4-7-8</string>
+    <string name="breath_coherent">Coherent 5-5</string>
+    <string name="breath_inhale">Inhale</string>
+    <string name="breath_hold">Hold</string>
+    <string name="breath_exhale">Exhale</string>
+    <string name="breath_rest">Rest</string>
+    <string name="breath_haptics">Gentle Haptics</string>
+
+    <!-- Worry Release (Let Go) -->
+    <string name="let_go_title">Release a Worry</string>
+    <string name="let_go_subtitle">Write what weighs on your mind. Nothing is saved — watch it dissolve into light.</string>
+    <string name="let_go_placeholder">What feels heavy right now?</string>
+    <string name="let_go_button">Release Into the Sky</string>
+    <string name="let_go_done">Released. Take one gentle breath.</string>
+
+    <!-- 5-4-3-2-1 Grounding -->
+    <string name="ground_title">5-4-3-2-1 Grounding</string>
+    <string name="ground_subtitle">Gently bring your mind back to this calm moment.</string>
+    <string name="ground_next">Next Step</string>
+    <string name="ground_finish">I Feel Calmer</string>
+
+    <!-- Timer -->
+    <string name="session_complete_title">Reset Complete</string>
+    <string name="session_complete_body">Take one last slow breath. Notice how your shoulders and jaw feel right now.</string>
+    <string name="session_complete_checkin">Log After-Session Check-In</string>
+
+    <!-- Calm AI -->
+    <string name="action_calm_ai">Calm AI</string>
+    <string name="ai_title">Calm AI</string>
+    <string name="ai_subtitle">Gentle wellness companion • not medical advice</string>
+    <string name="ai_tab_coach">Coach</string>
+    <string name="ai_tab_reset">My Reset</string>
+    <string name="ai_tab_story">Sleep Story</string>
+    <string name="ai_lang_hinglish">Hinglish</string>
+    <string name="ai_lang_english">English</string>
+    <string name="ai_coach_welcome">Namaste. Main aapka Calm AI companion hoon. Jo bhi mind mein chal raha hai share karo — ya neeche se ek quick prompt chuno.</string>
+    <string name="ai_coach_input_hint">Share how you feel…</string>
+    <string name="ai_send">Send message</string>
+    <string name="ai_clear_chat">New chat</string>
+    <string name="ai_thinking">Taking a gentle breath…</string>
+    <string name="ai_retry">Try Again</string>
+    <string name="ai_prompt_overthink">Mera mind overthink kar raha hai</string>
+    <string name="ai_prompt_sleep">Neend nahi aa rahi, relax karao</string>
+    <string name="ai_prompt_quick">Quick 2-min calm reset do</string>
+    <string name="ai_prompt_work">Work stress release karna hai</string>
+    <string name="ai_reset_heading">Personalized 3D Reset</string>
+    <string name="ai_reset_desc">Apna mood likho (ya blank chhodo) — AI aapke stress score ke hisaab se best 3D world, breathing pattern aur timer choose karega.</string>
+    <string name="ai_reset_hint">e.g. Sir bhaari hai, aankhein thak gayi hain…</string>
+    <string name="ai_reset_generate">Suggest My Reset</string>
+    <string name="ai_reset_start">Start Personalized Reset</string>
+    <string name="ai_reset_label_scene">Sanctuary</string>
+    <string name="ai_reset_label_breath">Breathing</string>
+    <string name="ai_reset_label_timer">Timer</string>
+    <string name="ai_story_heading">Guided Sleep Visualization</string>
+    <string name="ai_story_desc">Pick a soothing atmosphere and read slowly along with your breath.</string>
+    <string name="ai_story_theme_rain">Rainy Window</string>
+    <string name="ai_story_theme_ocean">Starlit Ocean</string>
+    <string name="ai_story_theme_cabin">Warm Cabin Fire</string>
+    <string name="ai_story_theme_cosmos">Floating Cosmos</string>
+    <string name="ai_story_generate">Create Visualization</string>
+    <string name="ai_dismiss_affirmation">Dismiss affirmation</string>
+    <string name="ai_voice_listen">Listen with Calm Voice</string>
+    <string name="ai_voice_stop">Stop Voice</string>
+    <string name="breath_voice_cue">Voice Guide</string>
+
+    <!-- Twilight Grove (Light & Chimes) -->
+    <string name="action_twilight_grove">Light &amp; Chime</string>
+    <string name="twilight_title">TWILIGHT GROVE</string>
+    <string name="twilight_subtitle">Slow-Motion Fireflies &amp; Wind Chimes</string>
+    <string name="twilight_hint">Trace to weave light • Chimes in harmony</string>
+    <string name="twilight_sound_toggle">Toggle chime audio</string>
+
+    <!-- Prana Mirror (Live Breath + Tilt Gravity + Sacred Cymatics) -->
+    <string name="action_prana_mirror">Prana Live</string>
+    <string name="prana_title">PRANA MIRROR</string>
+    <string name="prana_subtitle">Breath, Sound &amp; Tilt Sacred Cymatics</string>
+    <string name="prana_hint_mic">Blow softly, hum \"Om\" or tilt phone to bend light</string>
+    <string name="prana_hint_touch">Hold &amp; swirl to breathe light • Tap Mic to sense breath</string>
+    <string name="prana_mic_enable">Live Mic</string>
+    <string name="prana_mic_active">Listening</string>
+    <string name="prana_mic_denied">Mic blocked — touch &amp; tilt active</string>
+    <string name="prana_state_ready">Breathe softly…</string>
+    <string name="prana_state_flow">Gentle Flow</string>
+    <string name="prana_state_deep">Deep Exhale</string>
+    <string name="prana_state_hum">Om Resonance</string>
+    <string name="prana_mode_mandala">Mandala</string>
+    <string name="prana_mode_lotus">Lotus</string>
+    <string name="prana_mode_portal">Portal</string>
+    <string name="prana_mode_aurora">Aurora</string>
+    <string name="prana_freq_432">432 Hz</string>
+    <string name="prana_freq_528">528 Hz</string>
+    <string name="prana_freq_om">136 Hz Om</string>
+    <string name="prana_sound_toggle">Toggle tanpura audio</string>
+    <string name="prana_haptic_toggle">Toggle heartbeat haptics</string>
+    <string name="prana_tilt_active">Tilt Gravity On</string>
+
+    <!-- Heart Heal (Breakup & Emotional Healing Sanctuary) -->
+    <string name="action_heart_heal">Heart Heal</string>
+    <string name="heal_title">HEART HEAL</string>
+    <string name="heal_subtitle">Quiet space for heavy hearts • nothing saved</string>
+    <string name="heal_sound_toggle">Toggle rain &amp; piano</string>
+    <string name="heal_tab_letter">Unsent Letter</string>
+    <string name="heal_tab_urge">No-Contact 60s</string>
+    <string name="heal_tab_closure">Closure</string>
+    <string name="heal_tab_comfort">Comfort AI</string>
+    <string name="heal_letter_heading">Write what you never sent</string>
+    <string name="heal_letter_sub">Everything here dissolves into the rain — never stored, never judged.</string>
+    <string name="heal_letter_placeholder">Dear you, I still wanted to say…</string>
+    <string name="heal_letter_release">Let It Dissolve Into Rain</string>
+    <string name="heal_letter_released">Released into the night sky. Breathe gently — you carried enough today.</string>
+    <string name="heal_letter_write_again">Write Another</string>
+    <string name="heal_prompt_miss">I miss what we used to be</string>
+    <string name="heal_prompt_hurt">Why did it hurt so much?</string>
+    <string name="heal_prompt_letgo">I am ready to let go slowly</string>
+    <string name="heal_urge_heading">Hold On For 60 Seconds</string>
+    <string name="heal_urge_sub">Missing them is a wave, not a command. Let this minute pass before you text or check.</string>
+    <string name="heal_urge_start">Hold Me Back (60s)</string>
+    <string name="heal_urge_reset">Restart 60s</string>
+    <string name="heal_urge_done">You chose your peace tonight. Proud of you.</string>
+    <string name="heal_closure_next">Next Step</string>
+    <string name="heal_closure_finish">I Choose My Peace</string>
+    <string name="heal_closure_done">Your heart is still whole enough to heal. Take one gentle breath.</string>
+    <string name="heal_ai_heading">Late-Night Comfort Note</string>
+    <string name="heal_ai_sub">Share what feels heaviest — get a gentle, non-judgmental note you can listen to with eyes closed.</string>
+    <string name="heal_ai_hint">e.g. Aaj bahut yaad aa rahi hai…</string>
+    <string name="heal_ai_generate">Hold My Heart (AI Note)</string>
+    <string name="heal_ai_empty_error">Could not reach Calm AI right now. Try taking 3 slow breaths with the rain.</string>
+    <string name="heal_crisis_hint">If pain feels overwhelming, please talk to someone you trust or call Tele-MANAS 14416 (India) / 988 (US).</string>
+
+    <!-- Dream Mixer (6-Layer Custom Sleep & Nature Sound Studio) -->
+    <string name="action_dream_mixer">Sound Mix</string>
+    <string name="mixer_title">DREAM MIXER</string>
+    <string name="mixer_subtitle">Blend 6 live nature layers &amp; sleep fade-out</string>
+    <string name="mixer_play_toggle">Toggle sound mix playback</string>
+    <string name="mixer_layer_rain">Night Rain</string>
+    <string name="mixer_layer_fire">Bonfire</string>
+    <string name="mixer_layer_ocean">Ocean Waves</string>
+    <string name="mixer_layer_birds">Dawn Birds</string>
+    <string name="mixer_layer_crickets">Crickets</string>
+    <string name="mixer_layer_bowl">432 Hz Bowl</string>
+    <string name="mixer_preset_dawn">Village Dawn</string>
+    <string name="mixer_preset_rain">Midnight Fire</string>
+    <string name="mixer_preset_ocean">Beach Sleep</string>
+    <string name="mixer_preset_focus">Deep Focus</string>
+    <string name="mixer_preset_clear">Clear</string>
+    <string name="mixer_sleep_label">Sleep Fade-Out</string>
+    <string name="mixer_sleep_off">Off</string>
+</resources>
